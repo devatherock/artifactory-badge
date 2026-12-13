@@ -16,6 +16,7 @@
 - fix(deps): update dependency org.jsoup:jsoup to v1.21.2
 - chore(deps): update gradle to v9
 - Switched to com.gradleup.shadow gradle plugin from com.github.johnrengelman.shadow
+- chore(deps): update cimg/openjdk docker tag to v21.0.13
 
 ## [3.1.0] - 2024-10-22
 ### Changed

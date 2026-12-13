@@ -13,10 +13,12 @@
 - chore(deps): update plugin io.gatling.gradle to v3.14.5.1
 - chore(deps): update plugin org.sonarqube to v6.3.1.5724
 - chore(deps): update alpine docker tag to v3.22.2
-- fix(deps): update dependency org.jsoup:jsoup to v1.21.2
 - chore(deps): update gradle to v9
 - Switched to com.gradleup.shadow gradle plugin from com.github.johnrengelman.shadow
 - chore(deps): update cimg/openjdk docker tag to v21.0.13
+
+### Removed
+- Coveralls plugin
 
 ## [3.1.0] - 2024-10-22
 ### Changed

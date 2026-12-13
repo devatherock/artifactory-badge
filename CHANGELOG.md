@@ -16,6 +16,7 @@
 - chore(deps): update gradle to v9
 - Switched to com.gradleup.shadow gradle plugin from com.github.johnrengelman.shadow
 - chore(deps): update cimg/openjdk docker tag to v21.0.13
+- chore(deps): update wiremock/wiremock docker tag to v3.13.2
 
 ### Removed
 - Coveralls plugin

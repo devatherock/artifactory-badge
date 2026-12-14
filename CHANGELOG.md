@@ -17,6 +17,7 @@
 - chore(deps): update wiremock/wiremock docker tag to v3.13.2
 - Upgraded sonar plugin to v7
 - Used full checkout in CircleCI, to fix `Missing blob` error in sonar
+- Upgraded ubuntu version in CircleCI, for jdk version upgrade
 
 ### Removed
 - Coveralls plugin

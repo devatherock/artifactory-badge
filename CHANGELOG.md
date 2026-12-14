@@ -16,11 +16,11 @@
 - chore(deps): update cimg/openjdk docker tag to v21.0.13
 - chore(deps): update wiremock/wiremock docker tag to v3.13.2
 - Upgraded sonar plugin to v7
-- Used full checkout in CircleCI, to fix `Missing blob` error in sonar
-- Upgraded ubuntu version in CircleCI, for jdk version upgrade
+- Replaced `cglib` with `bytebuddy`
 
 ### Removed
 - Coveralls plugin
+- Jacoco version override
 
 ## [3.1.0] - 2024-10-22
 ### Changed

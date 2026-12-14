@@ -5,18 +5,17 @@
 - Outbound API call throttling logic to be per incoming request instead of global
 - fix(deps): update dependency net.logstash.logback:logstash-logback-encoder to v8.1
 - fix(deps): update dependency org.wiremock:wiremock to v3.13.1
-- chore(deps): update wiremock/wiremock docker tag to v3.13.1
 - fix(deps): update dependency org.projectlombok:lombok to v1.18.42
 - chore(deps): update plugin io.micronaut.application to v4.5.5
 - fix(deps): update dependency ch.qos.logback:logback-classic to v1.5.19
 - chore(deps): update plugin com.diffplug.spotless to v7.2.1
 - chore(deps): update plugin io.gatling.gradle to v3.14.5.1
-- chore(deps): update plugin org.sonarqube to v6.3.1.5724
 - chore(deps): update alpine docker tag to v3.22.2
 - chore(deps): update gradle to v9
 - Switched to com.gradleup.shadow gradle plugin from com.github.johnrengelman.shadow
 - chore(deps): update cimg/openjdk docker tag to v21.0.13
 - chore(deps): update wiremock/wiremock docker tag to v3.13.2
+- Upgraded sonar plugin to v7
 
 ### Removed
 - Coveralls plugin

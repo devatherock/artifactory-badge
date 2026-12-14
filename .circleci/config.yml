@@ -72,7 +72,8 @@ jobs:
   test:
     executor: jdk-executor
     steps:
-      - checkout
+      - checkout:
+          method: full
       - attach_workspace:
           at: ~/artifactory-badge
       - restore_cache:
@@ -88,7 +89,8 @@ jobs:
   build:
     executor: jdk-executor
     steps:
-      - checkout
+      - checkout:
+          method: full
       - attach_workspace:
           at: ~/artifactory-badge
       - restore_cache:

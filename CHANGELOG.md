@@ -17,6 +17,7 @@
 - chore(deps): update wiremock/wiremock docker tag to v3.13.2
 - Upgraded sonar plugin to v7
 - Replaced `cglib` with `bytebuddy`
+- chore(deps): update wiremock/wiremock docker tag to v3.13.3
 
 ### Removed
 - Coveralls plugin

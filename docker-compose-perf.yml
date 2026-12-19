@@ -1,7 +1,7 @@
 services:
 
   wiremock:
-    image: wiremock/wiremock:3.13.2
+    image: wiremock/wiremock:3.13.3
     ports:
       - '8081:8080'
     volumes:

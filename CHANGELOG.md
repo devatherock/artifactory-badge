@@ -19,6 +19,7 @@
 - Replaced `cglib` with `bytebuddy`
 - chore(deps): update wiremock/wiremock docker tag to v3.13.3
 - fix(deps): update dependency org.projectlombok:lombok to v1.18.48
+- fix(deps): update dependency org.wiremock:wiremock to v3.13.3
 
 ### Removed
 - Coveralls plugin

@@ -23,6 +23,7 @@
 - chore(deps): update plugin io.gatling.gradle to v3.17.0
 - fix(deps): update dependency ch.qos.logback:logback-classic to v1.6.10
 - fix(deps): update dependency org.objenesis:objenesis to v3.6
+- fix(deps): update dependency org.spockframework:spock-core to v2.5-groovy-6.0
 
 ### Removed
 - Coveralls plugin

@@ -20,6 +20,7 @@
 - chore(deps): update plugin com.gradleup.shadow to v9.6.1
 - Upgraded micronaut platform to `4.10.26`
 - Upgraded micronaut application plugin to `4.6.2`
+- chore(deps): update plugin io.gatling.gradle to v3.17.0
 
 ### Removed
 - Coveralls plugin

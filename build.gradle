@@ -6,7 +6,7 @@ plugins {
     id 'jacoco'
     id 'org.sonarqube' version '7.6.0.18749'
     id 'com.diffplug.spotless' version '7.2.1'
-    id 'io.gatling.gradle' version '3.14.5.1'
+    id 'io.gatling.gradle' version '3.17.0'
 }
 
 version "3.0.0"

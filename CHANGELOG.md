@@ -21,6 +21,7 @@
 - Upgraded micronaut platform to `4.10.26`
 - Upgraded micronaut application plugin to `4.6.2`
 - chore(deps): update plugin io.gatling.gradle to v3.17.0
+- fix(deps): update dependency ch.qos.logback:logback-classic to v1.6.10
 
 ### Removed
 - Coveralls plugin

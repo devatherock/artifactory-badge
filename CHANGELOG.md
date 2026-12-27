@@ -24,6 +24,7 @@
 - fix(deps): update dependency ch.qos.logback:logback-classic to v1.6.10
 - fix(deps): update dependency org.objenesis:objenesis to v3.6
 - fix(deps): update dependency org.spockframework:spock-core to v2.5-groovy-6.0
+- chore(deps): update cimg/openjdk docker tag to v25
 
 ### Removed
 - Coveralls plugin

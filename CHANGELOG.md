@@ -26,6 +26,7 @@
 - fix(deps): update dependency org.spockframework:spock-core to v2.5-groovy-6.0
 - chore(deps): update cimg/openjdk docker tag to v25
 - chore(deps): update plugin com.diffplug.spotless to v8
+- fix(deps): update dependency net.logstash.logback:logstash-logback-encoder to v9
 
 ### Removed
 - Coveralls plugin
